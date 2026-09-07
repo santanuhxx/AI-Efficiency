@@ -1,6 +1,6 @@
 .PHONY: train train-ddp train-ddp-compress train-final train-no-wandb profile benchmark plot test clean help
 
-NPROC ?= 1
+NPROC ?= 2
 
 help:
 	@echo "TrainFlow - Distributed ML Training Orchestrator"
