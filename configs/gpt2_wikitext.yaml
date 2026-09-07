@@ -7,19 +7,19 @@ model:
   n_head: 12
 
 training:
-  batch_size: 1
+  batch_size: 8
   gradient_accumulation_steps: 16
   learning_rate: 3.0e-4
   weight_decay: 0.1
   warmup_steps: 200
   max_steps: 5000
   max_grad_norm: 1.0
-  mixed_precision: "fp16"
+  mixed_precision: "bf16"
 
 data:
   dataset: "wikitext"
   dataset_config: "wikitext-103-raw-v1"
-  seq_length: 128
+  seq_length: 512
   num_workers: 4
 
 checkpoint:
